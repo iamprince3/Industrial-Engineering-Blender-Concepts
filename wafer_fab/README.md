@@ -94,3 +94,7 @@ There is no IEC address table, PLC runtime, industrial network, safety E-stop, a
 - Original camera stills and original functional architecture diagram.
 - Portable native verifier: `blender -b --python verify_and_render.py -- --folder . --scene wafer_fab`; this creates fresh renders and updates local validation metadata, so use a working copy.
 - Native validation JSON, verification/checksum manifest, report DOCX and PDF when included.
+
+## Editable technical portfolio presentation
+
+- [Download the 7-slide engineering presentation](wafer_fab_Technical_Portfolio.pptx) — genuine native Blender render evidence, editable structure, software verification and scope limitations.

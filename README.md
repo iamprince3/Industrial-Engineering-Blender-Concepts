@@ -25,3 +25,11 @@ No vendor binaries, external texture libraries, project ZIP duplicates or person
 ## License
 
 Original project code, procedural models, illustrations and documentation included here are offered under the [MIT License](LICENSE). The referenced engineering organizations and trademarks remain their respective owners' property. Links to third-party reference material are citations, not grants of permission to reproduce their proprietary content.
+
+## Editable project presentations
+
+- [Wafer Fab PPTX](wafer_fab/wafer_fab_Technical_Portfolio.pptx)
+- [Offshore Hvdc PPTX](offshore_hvdc/offshore_hvdc_Technical_Portfolio.pptx)
+- [Ai Data Center PPTX](ai_data_center/ai_data_center_Technical_Portfolio.pptx)
+- [Pumped Hydro PPTX](pumped_hydro/pumped_hydro_Technical_Portfolio.pptx)
+- [Electric Container Port PPTX](electric_container_port/electric_container_port_Technical_Portfolio.pptx)
