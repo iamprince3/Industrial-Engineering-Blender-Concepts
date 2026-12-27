@@ -1,0 +1,139 @@
+{
+  "scene": "ai_data_center",
+  "scene_name": "Liquid-cooled AI Compute Hall",
+  "blender_version": "4.3.2",
+  "objects": 2118,
+  "mesh_objects": 2080,
+  "vertices": 37656,
+  "animated_objects": 8,
+  "cameras": 2,
+  "materials": 27,
+  "geometry_checks": "PASS",
+  "check_scope": "finite transforms, nonempty native meshes, named cameras; not physical clearance or engineering validation",
+  "renders": [
+    {
+      "file": "ai_data_center_overview.png",
+      "frame": 1,
+      "camera": "01 Overview",
+      "width": 1440,
+      "height": 892
+    },
+    {
+      "file": "ai_data_center_detail.png",
+      "frame": 97,
+      "camera": "02 Technical detail",
+      "width": 1440,
+      "height": 892
+    }
+  ],
+  "native_reopen": "PASS",
+  "verification": [
+    {
+      "check": "Native independent reopen",
+      "status": "PASS",
+      "observed": "Liquid-cooled AI Compute Hall"
+    },
+    {
+      "check": "No external linked .blend libraries",
+      "status": "PASS",
+      "observed": 0
+    },
+    {
+      "check": "No unpacked external image references",
+      "status": "PASS",
+      "observed": []
+    },
+    {
+      "check": "Finite transforms / native mesh coordinates",
+      "status": "PASS",
+      "observed": "all objects/vertices"
+    },
+    {
+      "check": "Nonempty native meshes",
+      "status": "PASS",
+      "observed": 2080
+    },
+    {
+      "check": "All native meshes assigned material",
+      "status": "PASS",
+      "observed": "every mesh material slot"
+    },
+    {
+      "check": "Asset count:  server tray",
+      "status": "PASS",
+      "observed": {
+        "observed": 208,
+        "expected": 208
+      }
+    },
+    {
+      "check": "Asset count: CDU skid base",
+      "status": "PASS",
+      "observed": {
+        "observed": 2,
+        "expected": 2
+      }
+    },
+    {
+      "check": "Asset count: Axial fan rotor",
+      "status": "PASS",
+      "observed": {
+        "observed": 8,
+        "expected": 8
+      }
+    },
+    {
+      "check": "Asset count: Plate exchanger end frame",
+      "status": "PASS",
+      "observed": {
+        "observed": 4,
+        "expected": 4
+      }
+    },
+    {
+      "check": "Asset count: Technology cooling loop overhead",
+      "status": "PASS",
+      "observed": {
+        "observed": 4,
+        "expected": 4
+      }
+    },
+    {
+      "check": "Animated native object transform changed at sampled frames",
+      "status": "PASS",
+      "observed": {
+        "moving": [
+          "Axial fan rotor",
+          "Axial fan rotor.001",
+          "Axial fan rotor.002",
+          "Axial fan rotor.003",
+          "Axial fan rotor.004",
+          "Axial fan rotor.005",
+          "Axial fan rotor.006",
+          "Axial fan rotor.007"
+        ],
+        "native_action_nodes": 8
+      }
+    },
+    {
+      "check": "Frame camera bookmarks correctly switch",
+      "status": "PASS",
+      "observed": [
+        "01 Overview",
+        "02 Technical detail"
+      ]
+    }
+  ],
+  "animation_sample_frames": [
+    1,
+    17,
+    49,
+    97,
+    145,
+    192
+  ],
+  "motion_scope": "Sampled keyframed transforms only; not physical/collision/PLC/kinematic certification.",
+  "native_verification_passed": 13,
+  "native_verification_total": 13,
+  "blend_sha256": "0c9d0b8c9b9d3261d34510724af61a1641468509c9eb9e2b3ddfd99bdc49b4f9"
+}

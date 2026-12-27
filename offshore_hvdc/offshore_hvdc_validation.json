@@ -1,0 +1,121 @@
+{
+  "scene": "offshore_hvdc",
+  "scene_name": "Offshore HVDC Energy Hub",
+  "blender_version": "4.3.2",
+  "objects": 382,
+  "mesh_objects": 366,
+  "vertices": 8640,
+  "animated_objects": 6,
+  "cameras": 2,
+  "materials": 27,
+  "geometry_checks": "PASS",
+  "check_scope": "finite transforms, nonempty native meshes, named cameras; not physical clearance or engineering validation",
+  "renders": [
+    {
+      "file": "offshore_hvdc_overview.png",
+      "frame": 1,
+      "camera": "01 Overview",
+      "width": 1440,
+      "height": 892
+    },
+    {
+      "file": "offshore_hvdc_detail.png",
+      "frame": 97,
+      "camera": "02 Technical detail",
+      "width": 1440,
+      "height": 892
+    }
+  ],
+  "native_reopen": "PASS",
+  "verification": [
+    {
+      "check": "Native independent reopen",
+      "status": "PASS",
+      "observed": "Offshore HVDC Energy Hub"
+    },
+    {
+      "check": "No external linked .blend libraries",
+      "status": "PASS",
+      "observed": 0
+    },
+    {
+      "check": "No unpacked external image references",
+      "status": "PASS",
+      "observed": []
+    },
+    {
+      "check": "Finite transforms / native mesh coordinates",
+      "status": "PASS",
+      "observed": "all objects/vertices"
+    },
+    {
+      "check": "Nonempty native meshes",
+      "status": "PASS",
+      "observed": 366
+    },
+    {
+      "check": "All native meshes assigned material",
+      "status": "PASS",
+      "observed": "every mesh material slot"
+    },
+    {
+      "check": "Asset count: rotor axis",
+      "status": "PASS",
+      "observed": {
+        "observed": 6,
+        "expected": 6
+      }
+    },
+    {
+      "check": "Asset count: Converter transformer tank",
+      "status": "PASS",
+      "observed": {
+        "observed": 2,
+        "expected": 2
+      }
+    },
+    {
+      "check": "Asset count: Generic modular valve level",
+      "status": "PASS",
+      "observed": {
+        "observed": 32,
+        "expected": 32
+      }
+    },
+    {
+      "check": "Animated native object transform changed at sampled frames",
+      "status": "PASS",
+      "observed": {
+        "moving": [
+          "WTG_01 rotor axis",
+          "WTG_02 rotor axis",
+          "WTG_03 rotor axis",
+          "WTG_04 rotor axis",
+          "WTG_05 rotor axis",
+          "WTG_06 rotor axis"
+        ],
+        "native_action_nodes": 6
+      }
+    },
+    {
+      "check": "Frame camera bookmarks correctly switch",
+      "status": "PASS",
+      "observed": [
+        "01 Overview",
+        "02 Technical detail"
+      ]
+    }
+  ],
+  "animation_sample_frames": [
+    1,
+    17,
+    49,
+    97,
+    145,
+    192
+  ],
+  "motion_scope": "Sampled keyframed transforms only; not physical/collision/PLC/kinematic certification.",
+  "native_verification_passed": 11,
+  "native_verification_total": 11,
+  "blend_sha256": "187e2de310eb521a45575e668969281f0387758c6e407004c3106086c6f24ef9"
+}

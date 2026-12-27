@@ -1,0 +1,128 @@
+{
+  "scene": "electric_container_port",
+  "scene_name": "Electrified Container Port",
+  "blender_version": "4.3.2",
+  "objects": 3481,
+  "mesh_objects": 3461,
+  "vertices": 36716,
+  "animated_objects": 5,
+  "cameras": 2,
+  "materials": 27,
+  "geometry_checks": "PASS",
+  "check_scope": "finite transforms, nonempty native meshes, named cameras; not physical clearance or engineering validation",
+  "renders": [
+    {
+      "file": "electric_container_port_overview.png",
+      "frame": 1,
+      "camera": "01 Overview",
+      "width": 1440,
+      "height": 892
+    },
+    {
+      "file": "electric_container_port_detail.png",
+      "frame": 97,
+      "camera": "02 Technical detail",
+      "width": 1440,
+      "height": 892
+    }
+  ],
+  "native_reopen": "PASS",
+  "verification": [
+    {
+      "check": "Native independent reopen",
+      "status": "PASS",
+      "observed": "Electrified Container Port"
+    },
+    {
+      "check": "No external linked .blend libraries",
+      "status": "PASS",
+      "observed": 0
+    },
+    {
+      "check": "No unpacked external image references",
+      "status": "PASS",
+      "observed": []
+    },
+    {
+      "check": "Finite transforms / native mesh coordinates",
+      "status": "PASS",
+      "observed": "all objects/vertices"
+    },
+    {
+      "check": "Nonempty native meshes",
+      "status": "PASS",
+      "observed": 3461
+    },
+    {
+      "check": "All native meshes assigned material",
+      "status": "PASS",
+      "observed": "every mesh material slot"
+    },
+    {
+      "check": "Asset count: STS traversing trolley",
+      "status": "PASS",
+      "observed": {
+        "observed": 2,
+        "expected": 2
+      }
+    },
+    {
+      "check": "Asset count: Battery AGV ",
+      "status": "PASS",
+      "observed": {
+        "observed": 3,
+        "expected": 3
+      }
+    },
+    {
+      "check": "Asset count: AGV DC charger shell",
+      "status": "PASS",
+      "observed": {
+        "observed": 3,
+        "expected": 3
+      }
+    },
+    {
+      "check": "Asset count: Shore power connecting station shell",
+      "status": "PASS",
+      "observed": {
+        "observed": 2,
+        "expected": 2
+      }
+    },
+    {
+      "check": "Animated native object transform changed at sampled frames",
+      "status": "PASS",
+      "observed": {
+        "moving": [
+          "STS traversing trolley",
+          "STS traversing trolley.001",
+          "Battery AGV 1",
+          "Battery AGV 2",
+          "Battery AGV 3"
+        ],
+        "native_action_nodes": 5
+      }
+    },
+    {
+      "check": "Frame camera bookmarks correctly switch",
+      "status": "PASS",
+      "observed": [
+        "01 Overview",
+        "02 Technical detail"
+      ]
+    }
+  ],
+  "animation_sample_frames": [
+    1,
+    17,
+    49,
+    97,
+    145,
+    192
+  ],
+  "motion_scope": "Sampled keyframed transforms only; not physical/collision/PLC/kinematic certification.",
+  "native_verification_passed": 12,
+  "native_verification_total": 12,
+  "blend_sha256": "6a345ac8d3f9fb05423a4ca2c53d720a25b4e939901e32c238c9a070100744b4"
+}
