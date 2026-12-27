@@ -97,3 +97,15 @@ There is no IEC address table, PLC runtime, industrial network, safety E-stop, a
 ## Editable technical portfolio presentation
 
 - [Download the 7-slide engineering presentation](pumped_hydro_Technical_Portfolio.pptx) — genuine native Blender render evidence, editable structure, software verification and scope limitations.
+
+
+## Corporate documentation and native walkthrough
+
+- [Corporate technical report (PDF)](Documentation/pumped_hydro_Corporate_Technical_Report.pdf) — 7 pages, actual native renders, architecture, modeling choices, materials, render settings, validation and restore.
+- [Corporate project presentation (PPTX)](Documentation/pumped_hydro_Corporate_Project_Presentation.pptx) — 9 editable slides with standard native click-to-advance Fade transitions.
+- [120-second native Blender walkthrough](https://github.com/iamprince3/Industrial-Engineering-Blender-Concepts/releases/download/native-walkthroughs-2026-12-27/PUMPED_HYDRO_Native_Blender_Walkthrough_120s.mp4) — 1440 × 892 video, original synthesized industrial ambience, verified native model capture.
+- [Release and verification assets](https://github.com/iamprince3/Industrial-Engineering-Blender-Concepts/releases/tag/native-walkthroughs-2026-12-27)
+
+![Actual native Blender viewport, walkthrough time 58 seconds](pumped_hydro_actual_walkthrough_capture.png)
+
+The video is an edited recording of this original Blender concept, not a physical industrial installation or actual factory footage.

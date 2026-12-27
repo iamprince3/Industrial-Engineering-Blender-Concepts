@@ -1,0 +1,71 @@
+{
+  "description": "Five verified original native-model walkthroughs, uploaded as release assets. No physical facility footage.",
+  "visual_QA": "60 originally reviewed decoded frames plus 15 independent sample frames reviewed before publication; exact file SHA-256 and size cross-checked.",
+  "files": [
+    {
+      "project": "wafer_fab",
+      "filename": "WAFER_FAB_Native_Blender_Walkthrough_120s.mp4",
+      "bytes": 27996967,
+      "sha256": "0d344e81d89ac1f7aae8ddd9a1116b3d892f40738489da41109f6403c2e1e993",
+      "nominal_duration_seconds": 120,
+      "native_captured_frames": 2864,
+      "resolution": "1440x892",
+      "decode_pass": true,
+      "source_blend_sha256": "fb85771ad2e51f2a77e9ad2412e887121ae8216748a499fe663c39ca5a7e069e",
+      "sound": "Original synthesized industrial ambience; not actual factory audio",
+      "scope": "Actual native Blender viewport recordings; educational design visualization only; no physical commissioning."
+    },
+    {
+      "project": "offshore_hvdc",
+      "filename": "OFFSHORE_HVDC_Native_Blender_Walkthrough_120s.mp4",
+      "bytes": 20318577,
+      "sha256": "138e993a0bd0a94f9a4220b55d6688e57360fbe5d1a5801b5b452b5ca92892ff",
+      "nominal_duration_seconds": 120,
+      "native_captured_frames": 2843,
+      "resolution": "1440x892",
+      "decode_pass": true,
+      "source_blend_sha256": "187e2de310eb521a45575e668969281f0387758c6e407004c3106086c6f24ef9",
+      "sound": "Original synthesized industrial ambience; not actual factory audio",
+      "scope": "Actual native Blender viewport recordings; educational design visualization only; no physical commissioning."
+    },
+    {
+      "project": "ai_data_center",
+      "filename": "AI_DATA_CENTER_Native_Blender_Walkthrough_120s.mp4",
+      "bytes": 22510043,
+      "sha256": "ed52f46f29392c7a7378da2cb5d44eabdf147bdcfae7d379047cd63ab0176c5e",
+      "nominal_duration_seconds": 120,
+      "native_captured_frames": 2558,
+      "resolution": "1440x892",
+      "decode_pass": true,
+      "source_blend_sha256": "0c9d0b8c9b9d3261d34510724af61a1641468509c9eb9e2b3ddfd99bdc49b4f9",
+      "sound": "Original synthesized industrial ambience; not actual factory audio",
+      "scope": "Actual native Blender viewport recordings; educational design visualization only; no physical commissioning."
+    },
+    {
+      "project": "pumped_hydro",
+      "filename": "PUMPED_HYDRO_Native_Blender_Walkthrough_120s.mp4",
+      "bytes": 17387705,
+      "sha256": "c055d4ea4a4c793c617296fda75c08ea160688dc55919239a141c27d296d63b9",
+      "nominal_duration_seconds": 120,
+      "native_captured_frames": 2835,
+      "resolution": "1440x892",
+      "decode_pass": true,
+      "source_blend_sha256": "22a5fb66095b391d1ba289df490bb09d8446af071f257d8f5dccac07974d1ecb",
+      "sound": "Original synthesized industrial ambience; not actual factory audio",
+      "scope": "Actual native Blender viewport recordings; educational design visualization only; no physical commissioning."
+    },
+    {
+      "project": "electric_container_port",
+      "filename": "ELECTRIC_CONTAINER_PORT_Native_Blender_Walkthrough_120s.mp4",
+      "bytes": 15076465,
+      "sha256": "5d4dca7e7bf5c77fdb6b7c7c27c494d27052f1f50c9899115225b5ba7b021e0a",
+      "nominal_duration_seconds": 120,
+      "native_captured_frames": 2534,
+      "resolution": "1440x892",
+      "decode_pass": true,
+      "source_blend_sha256": "6a345ac8d3f9fb05423a4ca2c53d720a25b4e939901e32c238c9a070100744b4",
+      "sound": "Original synthesized industrial ambience; not actual factory audio",
+      "scope": "Actual native Blender viewport recordings; educational design visualization only; no physical commissioning."
+    }
+  ]
+}

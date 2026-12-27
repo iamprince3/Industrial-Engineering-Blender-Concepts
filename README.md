@@ -33,3 +33,18 @@ Original project code, procedural models, illustrations and documentation includ
 - [Ai Data Center PPTX](ai_data_center/ai_data_center_Technical_Portfolio.pptx)
 - [Pumped Hydro PPTX](pumped_hydro/pumped_hydro_Technical_Portfolio.pptx)
 - [Electric Container Port PPTX](electric_container_port/electric_container_port_Technical_Portfolio.pptx)
+
+
+## Corporate technical documentation and actual walkthroughs
+
+Each concept has a separately designed technical report and editable slide presentation (native Fade transitions on every slide), with genuine Blender camera renders. Each walkthrough is an approximately 120-second recording of the original native model, not actual factory footage.
+
+| Project | Corporate report | Corporate PPTX | Native walkthrough | Actual viewport capture |
+|---|---|---|---|---|
+| Semiconductor Wafer Fabrication Cleanroom | [PDF](wafer_fab/Documentation/wafer_fab_Corporate_Technical_Report.pdf) | [PPTX](wafer_fab/Documentation/wafer_fab_Corporate_Project_Presentation.pptx) | [Walkthrough MP4](https://github.com/iamprince3/Industrial-Engineering-Blender-Concepts/releases/download/native-walkthroughs-2026-12-27/WAFER_FAB_Native_Blender_Walkthrough_120s.mp4) | [Captured viewport](wafer_fab/wafer_fab_actual_walkthrough_capture.png) |
+| Offshore Wind HVDC Energy Hub | [PDF](offshore_hvdc/Documentation/offshore_hvdc_Corporate_Technical_Report.pdf) | [PPTX](offshore_hvdc/Documentation/offshore_hvdc_Corporate_Project_Presentation.pptx) | [Walkthrough MP4](https://github.com/iamprince3/Industrial-Engineering-Blender-Concepts/releases/download/native-walkthroughs-2026-12-27/OFFSHORE_HVDC_Native_Blender_Walkthrough_120s.mp4) | [Captured viewport](offshore_hvdc/offshore_hvdc_actual_walkthrough_capture.png) |
+| Liquid-Cooled AI Compute Hall | [PDF](ai_data_center/Documentation/ai_data_center_Corporate_Technical_Report.pdf) | [PPTX](ai_data_center/Documentation/ai_data_center_Corporate_Project_Presentation.pptx) | [Walkthrough MP4](https://github.com/iamprince3/Industrial-Engineering-Blender-Concepts/releases/download/native-walkthroughs-2026-12-27/AI_DATA_CENTER_Native_Blender_Walkthrough_120s.mp4) | [Captured viewport](ai_data_center/ai_data_center_actual_walkthrough_capture.png) |
+| Underground Pumped Hydro Storage Cutaway | [PDF](pumped_hydro/Documentation/pumped_hydro_Corporate_Technical_Report.pdf) | [PPTX](pumped_hydro/Documentation/pumped_hydro_Corporate_Project_Presentation.pptx) | [Walkthrough MP4](https://github.com/iamprince3/Industrial-Engineering-Blender-Concepts/releases/download/native-walkthroughs-2026-12-27/PUMPED_HYDRO_Native_Blender_Walkthrough_120s.mp4) | [Captured viewport](pumped_hydro/pumped_hydro_actual_walkthrough_capture.png) |
+| Electrified Container Terminal | [PDF](electric_container_port/Documentation/electric_container_port_Corporate_Technical_Report.pdf) | [PPTX](electric_container_port/Documentation/electric_container_port_Corporate_Project_Presentation.pptx) | [Walkthrough MP4](https://github.com/iamprince3/Industrial-Engineering-Blender-Concepts/releases/download/native-walkthroughs-2026-12-27/ELECTRIC_CONTAINER_PORT_Native_Blender_Walkthrough_120s.mp4) | [Captured viewport](electric_container_port/electric_container_port_actual_walkthrough_capture.png) |
+
+All five walkthroughs are distributed as [GitHub release assets](https://github.com/iamprince3/Industrial-Engineering-Blender-Concepts/releases/tag/native-walkthroughs-2026-12-27), with [SHA-256 verification manifest](Walkthrough_SHA256_Manifest.json). Previous source, technical SOPs, camera renders, and presentations remain available.
