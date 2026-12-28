@@ -1,0 +1,69 @@
+{
+  "blender_version": "4.3.2",
+  "file": "HELIOS_MASTER.blend",
+  "scope": "Original conceptual educational visualization only. No operating reactor or engineering certification.",
+  "scene_count": 2,
+  "hall_objects": 1324,
+  "approved_studio_objects": 426,
+  "shared_approved_objects": 420,
+  "materials": 38,
+  "collections": [
+    "01 | Approved core - linked original assets",
+    "02 | Research hall architecture",
+    "03 | Visitor routes and decorative safety cues",
+    "04 | Remote maintenance visual gallery",
+    "05 | Cryogenic and vacuum educational motifs",
+    "06 | Power conversion interpretive gallery",
+    "07 | Observation gallery and interpretive control room",
+    "08 | Worker-scale educational figures",
+    "09 | Interpretation and gallery signs",
+    "10 | Cameras and lighting"
+  ],
+  "linked_external_libraries": 0,
+  "external_unpacked_images": 0,
+  "camera_markers": [
+    {
+      "frame": 1,
+      "name": "01 | HELIOS architectural reveal",
+      "native_action": "01 | HELIOS architectural revealAction"
+    },
+    {
+      "frame": 61,
+      "name": "02 | In-hall reactor hero",
+      "native_action": "02 | In-hall reactor heroAction"
+    },
+    {
+      "frame": 121,
+      "name": "03 | Utility gallery",
+      "native_action": "03 | Utility galleryAction"
+    },
+    {
+      "frame": 181,
+      "name": "04 | Remote handling exhibit",
+      "native_action": "04 | Remote handling exhibitAction"
+    },
+    {
+      "frame": 241,
+      "name": "05 | Observation gallery",
+      "native_action": "05 | Observation galleryAction"
+    },
+    {
+      "frame": 301,
+      "name": "06 | Power conversion exhibit",
+      "native_action": "06 | Power conversion exhibitAction"
+    }
+  ],
+  "frame_range": [
+    1,
+    360
+  ],
+  "fps": 24,
+  "passed": [
+    "Opened native .blend in a fresh Blender process",
+    "Active hall scene and default camera verified",
+    "Approved studio scene retained, linked shared reactor asset objects verified",
+    "Ten organized main-scene collections verified",
+    "All six marker-selected cameras and native camera keyframe actions verified",
+    "No external linked .blend libraries or unpacked file image dependencies"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "calm": {
+    "samples": 1601,
+    "energy_residual_pct": 3.861451463274098e-07,
+    "max_heave_m": 0.2536217642738135,
+    "max_pitch_deg": 0.9234345835200153,
+    "step_halved_heave_max_diff_m": 3.962858596828767e-09,
+    "step_halved_pitch_max_diff_rad": 8.883673310866591e-11
+  },
+  "reference": {
+    "samples": 1601,
+    "energy_residual_pct": 3.861452214558556e-07,
+    "max_heave_m": 0.724633612210896,
+    "max_pitch_deg": 2.638384524342903,
+    "step_halved_heave_max_diff_m": 1.132245264212628e-08,
+    "step_halved_pitch_max_diff_rad": 2.5381924166623104e-10
+  },
+  "rough": {
+    "samples": 1601,
+    "energy_residual_pct": 3.861452907169741e-07,
+    "max_heave_m": 1.0869504183163428,
+    "max_pitch_deg": 3.957576786514355,
+    "step_halved_heave_max_diff_m": 1.6983678241544453e-08,
+    "step_halved_pitch_max_diff_rad": 3.8072891887785953e-10
+  },
+  "constructed_buoyancy_residual_N": 0.0
+}

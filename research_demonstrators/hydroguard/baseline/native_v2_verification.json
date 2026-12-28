@@ -1,0 +1,7 @@
+{
+  "objects": 7307,
+  "animated_depth_objects": 144,
+  "sample_assertions": 5863,
+  "material_count": 25,
+  "scope": "Native reopen sampled exact depth scales and closure visibility; route edge visibility vs reconstructed model path asserted."
+}

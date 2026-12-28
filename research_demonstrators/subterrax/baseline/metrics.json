@@ -1,0 +1,210 @@
+{
+  "scope": "synthetic geometry only",
+  "segments": 593,
+  "routes": 38,
+  "excavation_routes": 6,
+  "pairwise_clearance_evaluations": 3558,
+  "scenario_summary": {
+    "E01": {
+      "minimum_clearance_m": -0.8900000000000001,
+      "overlapping_segments": 8,
+      "overlapping_routes": 4
+    },
+    "E02": {
+      "minimum_clearance_m": -0.55,
+      "overlapping_segments": 10,
+      "overlapping_routes": 5
+    },
+    "E03": {
+      "minimum_clearance_m": 1.1300000000000003,
+      "overlapping_segments": 0,
+      "overlapping_routes": 0
+    },
+    "E04": {
+      "minimum_clearance_m": 0.024069532421558182,
+      "overlapping_segments": 0,
+      "overlapping_routes": 0,
+      "uncertainty_draws": 1000,
+      "probability_any_overlap": 0.357,
+      "binomial_sampling_SE": 0.015150940564862632,
+      "route_hit_counts": {
+        "FIBER-03": 357
+      }
+    },
+    "E05": {
+      "minimum_clearance_m": -0.34999999999999976,
+      "overlapping_segments": 10,
+      "overlapping_routes": 5
+    },
+    "E06": {
+      "minimum_clearance_m": 2.2275723300355925,
+      "overlapping_segments": 0,
+      "overlapping_routes": 0
+    }
+  },
+  "tests": [
+    {
+      "test": "perpendicular crossing",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "parallel spacing",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "finite endpoint spacing",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "point segment degeneracy",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "two degenerate points",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "3D skew crossing projection",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "cylinder surface clearance",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "known overlap negative",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "exact touching at zero",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "24 symmetry fixtures",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "24 translation fixtures",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "E01 crosses four nominal water routes",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "E02 crosses five nominal electrical routes",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "E03 separated from all utilities",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "all pair count",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "expanded segments >=500",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "independent synthetic orthogonal route pairs",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "Monte Carlo deterministic same seed",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "Monte Carlo probability bounds and useful nontrivial near-pass",
+      "pass": true,
+      "criterion": null
+    }
+  ],
+  "ground_truth": {
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "tn": 214,
+    "precision": 1.0,
+    "recall": 1.0,
+    "expected_pairs": [
+      [
+        "E01",
+        "WATER-01"
+      ],
+      [
+        "E01",
+        "WATER-02"
+      ],
+      [
+        "E01",
+        "WATER-03"
+      ],
+      [
+        "E01",
+        "WATER-04"
+      ],
+      [
+        "E02",
+        "POWER-01"
+      ],
+      [
+        "E02",
+        "POWER-02"
+      ],
+      [
+        "E02",
+        "POWER-03"
+      ],
+      [
+        "E02",
+        "POWER-04"
+      ],
+      [
+        "E02",
+        "POWER-05"
+      ],
+      [
+        "E05",
+        "FEEDER-02"
+      ],
+      [
+        "E05",
+        "FEEDER-06"
+      ],
+      [
+        "E05",
+        "FEEDER-10"
+      ],
+      [
+        "E05",
+        "FEEDER-14"
+      ],
+      [
+        "E05",
+        "FEEDER-18"
+      ]
+    ],
+    "scope": "hand-constructed synthetic fixture only"
+  },
+  "model_notes": "Finite centerline segments with swept-radius capsules, not exact excavation rectangular trench. Independent Gaussian route translation, one offset per route per draw. Parameters illustrative."
+}

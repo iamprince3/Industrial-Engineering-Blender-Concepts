@@ -1,0 +1,149 @@
+{
+  "scope": "Synthetic metadata and deterministic discrete-event sorting; not vision, dynamics or physical safety validation.",
+  "tick_s": 0.25,
+  "window_ticks": 18,
+  "station_count": 3,
+  "fixtures": [
+    {
+      "policy": "FIFO",
+      "count": 2000,
+      "sorted": 1737,
+      "rejected": 263,
+      "input_mass_kg": 323.29563,
+      "sorted_mass_kg": 263.88135,
+      "reject_mass_kg": 59.41428,
+      "mass_error_kg": 2.1316282072803006e-14,
+      "purity_pct": 96.02444431938825,
+      "recovery_pct": 95.74494655559891,
+      "throughput_items_h": 4154.950166112957,
+      "failed_attempts": 136,
+      "resource_overlap": 0,
+      "processed_time_s": 1505.0
+    },
+    {
+      "policy": "ADAPTIVE",
+      "count": 2000,
+      "sorted": 1733,
+      "rejected": 267,
+      "input_mass_kg": 323.29563,
+      "sorted_mass_kg": 263.89766,
+      "reject_mass_kg": 59.39797,
+      "mass_error_kg": 4.263256414560601e-14,
+      "purity_pct": 96.02469002567133,
+      "recovery_pct": 95.75110937331323,
+      "throughput_items_h": 4147.448894798072,
+      "failed_attempts": 142,
+      "resource_overlap": 0,
+      "processed_time_s": 1504.25
+    }
+  ],
+  "tests": [
+    {
+      "test": "FIFO all 2000 unique terminal IDs",
+      "passed": true,
+      "observed": 2000
+    },
+    {
+      "test": "FIFO mass ledger closure < 1e-9 kg",
+      "passed": true,
+      "observed": 2.1316282072803006e-14
+    },
+    {
+      "test": "FIFO robot token occupancy no overlaps",
+      "passed": true,
+      "observed": 0
+    },
+    {
+      "test": "FIFO no accepted pick twice",
+      "passed": true,
+      "observed": 1737
+    },
+    {
+      "test": "FIFO legitimate station windows",
+      "passed": true,
+      "observed": 1873
+    },
+    {
+      "test": "FIFO all class labels valid",
+      "passed": true,
+      "observed": true
+    },
+    {
+      "test": "FIFO metrics bounded",
+      "passed": true,
+      "observed": [
+        96.02444431938825,
+        95.74494655559891
+      ]
+    },
+    {
+      "test": "ADAPTIVE all 2000 unique terminal IDs",
+      "passed": true,
+      "observed": 2000
+    },
+    {
+      "test": "ADAPTIVE mass ledger closure < 1e-9 kg",
+      "passed": true,
+      "observed": 4.263256414560601e-14
+    },
+    {
+      "test": "ADAPTIVE robot token occupancy no overlaps",
+      "passed": true,
+      "observed": 0
+    },
+    {
+      "test": "ADAPTIVE no accepted pick twice",
+      "passed": true,
+      "observed": 1733
+    },
+    {
+      "test": "ADAPTIVE legitimate station windows",
+      "passed": true,
+      "observed": 1875
+    },
+    {
+      "test": "ADAPTIVE all class labels valid",
+      "passed": true,
+      "observed": true
+    },
+    {
+      "test": "ADAPTIVE metrics bounded",
+      "passed": true,
+      "observed": [
+        96.02469002567133,
+        95.75110937331323
+      ]
+    },
+    {
+      "test": "Empty queue gives no output",
+      "passed": true,
+      "observed": 0
+    },
+    {
+      "test": "Residual bypasses all robots",
+      "passed": true,
+      "observed": "REJECT"
+    },
+    {
+      "test": "Two-item no-fault fixture purity and recovery both 100%",
+      "passed": true,
+      "observed": [
+        100.0,
+        100.0
+      ]
+    },
+    {
+      "test": "Determinism",
+      "passed": true,
+      "observed": true
+    },
+    {
+      "test": "72 additional 150-item congestion/failure trials",
+      "passed": true,
+      "observed": 72
+    }
+  ],
+  "passed": 19,
+  "total": 19,
+  "stress_runs": 72
+}

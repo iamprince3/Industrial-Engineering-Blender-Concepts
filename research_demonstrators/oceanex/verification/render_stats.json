@@ -1,0 +1,26 @@
+[
+  {
+    "camera": "V3 | Coastal panorama",
+    "frame": 191,
+    "resolution": [
+      1280,
+      720
+    ],
+    "cpu_threads": 2,
+    "cycles_samples": 40,
+    "elapsed_seconds": 55.29581498300013,
+    "image": "OCEANEX_V3_COASTAL_HERO.png"
+  },
+  {
+    "camera": "V3 | Deck & crew vessel",
+    "frame": 191,
+    "resolution": [
+      1280,
+      720
+    ],
+    "cpu_threads": 2,
+    "cycles_samples": 40,
+    "elapsed_seconds": 95.9549010540004,
+    "image": "OCEANEX_V3_DECK_DETAIL.png"
+  }
+]

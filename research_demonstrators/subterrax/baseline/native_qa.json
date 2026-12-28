@@ -1,0 +1,35 @@
+{
+  "blender": "4.3.2",
+  "objects": 739,
+  "checks": [
+    {
+      "check": "native Blender project opens",
+      "pass": true
+    },
+    {
+      "check": "38 route objects present",
+      "pass": true
+    },
+    {
+      "check": "14 overlap markers match nominal distinct route cases",
+      "pass": true
+    },
+    {
+      "check": "all 3558 pair results present",
+      "pass": true
+    },
+    {
+      "check": "no externally linked data",
+      "pass": true
+    },
+    {
+      "check": "render resolution 1280 x 720",
+      "pass": true
+    },
+    {
+      "check": "all 19 numeric checks passed",
+      "pass": true
+    }
+  ],
+  "scope": "Native re-open and geometry-presence checks, not field validation."
+}

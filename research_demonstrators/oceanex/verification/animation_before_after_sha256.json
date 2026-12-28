@@ -1,0 +1,15 @@
+{
+  "before": {
+    "Synthetic heave / pitch root": "38bb2d2eb2fc635968a25bed1d6b998e07ddeb529058ec69e5e4e8b40a4862a2",
+    "Blade rotor 10 RPM": "80fe7f659467477a3c21b2c3f1daa05a0225d0381fdfb82d0507327543febd96",
+    "Illustrative service vessel bob": "6466568d5f50131f5112c1cc7448c08030fd55035bcf870a98f5903ab0ccb1bc",
+    "Key": "3e2ca228e99107a26174ededa8a641b178d1c6abc1322bb226de8e970c21b551"
+  },
+  "after": {
+    "Synthetic heave / pitch root": "38bb2d2eb2fc635968a25bed1d6b998e07ddeb529058ec69e5e4e8b40a4862a2",
+    "Blade rotor 10 RPM": "80fe7f659467477a3c21b2c3f1daa05a0225d0381fdfb82d0507327543febd96",
+    "Illustrative service vessel bob": "6466568d5f50131f5112c1cc7448c08030fd55035bcf870a98f5903ab0ccb1bc",
+    "Key": "3e2ca228e99107a26174ededa8a641b178d1c6abc1322bb226de8e970c21b551"
+  },
+  "equal": true
+}

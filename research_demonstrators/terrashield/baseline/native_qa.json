@@ -1,0 +1,47 @@
+{
+  "blender": "4.3.2",
+  "objects": 953,
+  "checks": [
+    {
+      "check": "native Blender project opens",
+      "pass": true
+    },
+    {
+      "check": "17 independently animated native response groups",
+      "pass": true
+    },
+    {
+      "check": "all have 289 position keyframes",
+      "pass": true
+    },
+    {
+      "check": "all group positions match numerical CSV frame 1",
+      "pass": true
+    },
+    {
+      "check": "all group positions match numerical CSV frame 37",
+      "pass": true
+    },
+    {
+      "check": "all group positions match numerical CSV frame 146",
+      "pass": true
+    },
+    {
+      "check": "all group positions match numerical CSV frame 289",
+      "pass": true
+    },
+    {
+      "check": "no externally linked data",
+      "pass": true
+    },
+    {
+      "check": "native still resolution 1280 x 720",
+      "pass": true
+    },
+    {
+      "check": "all 26 numeric tests passed",
+      "pass": true
+    }
+  ],
+  "scope": "Native re-open and numeric-animation linkage only"
+}

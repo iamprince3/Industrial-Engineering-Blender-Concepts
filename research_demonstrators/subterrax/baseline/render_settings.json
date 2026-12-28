@@ -1,0 +1,14 @@
+{
+  "renderer": "Cycles CPU",
+  "blender": "4.3.2",
+  "samples": 48,
+  "threads": 2,
+  "denoise": false,
+  "resolution": [
+    1280,
+    720
+  ],
+  "frame": 1,
+  "exposure_override": 0.75,
+  "visual_qa": "Actual inspected image. Detailed scale model; not photoreal or field validation. Cutaway clear; rear roof near upper frame boundary and label-free hero; close-ups remain polish target."
+}

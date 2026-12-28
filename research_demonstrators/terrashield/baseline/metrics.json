@@ -1,0 +1,258 @@
+{
+  "scope": "synthetic reduced linear model only",
+  "parameters": {
+    "floors": 8,
+    "floor_mass_kg": 180000.0,
+    "story_stiffness_N_m": 18000000.0,
+    "base_mass_kg": 260000.0,
+    "isolation_stiffness_N_m": 1500000.0,
+    "story_height_m": 3.1,
+    "input": "smooth synthetic pulse, 12 s",
+    "integrator": "Newmark average acceleration; gamma=0.5 beta=0.25",
+    "fine_dt_s": 0.01
+  },
+  "metrics": {
+    "fixed": {
+      "first_mode_hz": 0.2936993099912871,
+      "roof_relative_peak_m": 0.13721579780531132,
+      "base_relative_peak_m": 0.0,
+      "max_interstorey_drift_ratio": 0.017383723599130072,
+      "roof_absolute_accel_peak_m_s2": 2.839905394348693,
+      "relative_equilibrium_residual": 3.2368250897516657e-15,
+      "roof_peak_dt_0p02_vs_0p01_fraction": 0.0014696258616885716,
+      "roof_peak_dt_0p01_vs_0p005_fraction": 0.0003684449272721725
+    },
+    "isolated": {
+      "first_mode_hz": 0.13638043790902019,
+      "roof_relative_peak_m": 0.04243827255921197,
+      "base_relative_peak_m": 0.055904964696748397,
+      "max_interstorey_drift_ratio": 0.0014153978388045012,
+      "roof_absolute_accel_peak_m_s2": 0.21514575508407607,
+      "relative_equilibrium_residual": 1.3840722668847619e-15,
+      "roof_peak_dt_0p02_vs_0p01_fraction": 0.001061963273750509,
+      "roof_peak_dt_0p01_vs_0p005_fraction": 0.00026561749176722384
+    }
+  },
+  "tests": [
+    {
+      "test": "fixed mass positive definite",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "fixed stiffness positive definite",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "fixed damping positive definite",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "fixed equilibrium residual < 1e-9",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "fixed zero excitation -> zero displacement",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "fixed step convergence (<2% roof peak)",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "isolated mass positive definite",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "isolated stiffness positive definite",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "isolated damping positive definite",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "isolated equilibrium residual < 1e-9",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "isolated zero excitation -> zero displacement",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "isolated step convergence (<2% roof peak)",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "fixed first frequency vs uniform shear-chain analytic",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "isolated first frequency below fixed",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "long_period fixed equilibrium residual all step sizes",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "long_period fixed convergence both steps < 2%",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "long_period isolated equilibrium residual all step sizes",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "long_period isolated convergence both steps < 2%",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "high_frequency fixed equilibrium residual all step sizes",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "high_frequency fixed convergence both steps < 2%",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "high_frequency isolated equilibrium residual all step sizes",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "high_frequency isolated convergence both steps < 2%",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "double_pulse fixed equilibrium residual all step sizes",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "double_pulse fixed convergence both steps < 2%",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "double_pulse isolated equilibrium residual all step sizes",
+      "pass": true,
+      "criterion": null
+    },
+    {
+      "test": "double_pulse isolated convergence both steps < 2%",
+      "pass": true,
+      "criterion": null
+    }
+  ],
+  "scenario_results": {
+    "broadband": {
+      "fixed": {
+        "first_mode_hz": 0.2936993099912871,
+        "roof_relative_peak_m": 0.13721579780531132,
+        "base_relative_peak_m": 0.0,
+        "max_interstorey_drift_ratio": 0.017383723599130072,
+        "roof_absolute_accel_peak_m_s2": 2.839905394348693,
+        "relative_equilibrium_residual": 3.2368250897516657e-15,
+        "roof_peak_dt_0p02_vs_0p01_fraction": 0.0014696258616885716,
+        "roof_peak_dt_0p01_vs_0p005_fraction": 0.0003684449272721725
+      },
+      "isolated": {
+        "first_mode_hz": 0.13638043790902019,
+        "roof_relative_peak_m": 0.04243827255921197,
+        "base_relative_peak_m": 0.055904964696748397,
+        "max_interstorey_drift_ratio": 0.0014153978388045012,
+        "roof_absolute_accel_peak_m_s2": 0.21514575508407607,
+        "relative_equilibrium_residual": 1.3840722668847619e-15,
+        "roof_peak_dt_0p02_vs_0p01_fraction": 0.001061963273750509,
+        "roof_peak_dt_0p01_vs_0p005_fraction": 0.00026561749176722384
+      }
+    },
+    "long_period": {
+      "fixed": {
+        "first_mode_hz": 0.2936993099912871,
+        "roof_relative_peak_m": 0.41640338009601935,
+        "base_relative_peak_m": 0.0,
+        "max_interstorey_drift_ratio": 0.025980953666708214,
+        "roof_absolute_accel_peak_m_s2": 1.3601651763266578,
+        "relative_equilibrium_residual": 3.1441531619803954e-14,
+        "roof_peak_dt_0p02_vs_0p01_fraction": 0.00022560577262808378,
+        "roof_peak_dt_0p01_vs_0p005_fraction": 2.7223452375129625e-05
+      },
+      "isolated": {
+        "first_mode_hz": 0.13638043790902019,
+        "roof_relative_peak_m": 1.4981008836982292,
+        "base_relative_peak_m": 1.1188703205236006,
+        "max_interstorey_drift_ratio": 0.026245961354073775,
+        "roof_absolute_accel_peak_m_s2": 1.104373032143487,
+        "relative_equilibrium_residual": 8.478322858378445e-14,
+        "roof_peak_dt_0p02_vs_0p01_fraction": 8.062670047286967e-05,
+        "roof_peak_dt_0p01_vs_0p005_fraction": 1.391011111318126e-05
+      }
+    },
+    "high_frequency": {
+      "fixed": {
+        "first_mode_hz": 0.2936993099912871,
+        "roof_relative_peak_m": 0.007421443441025079,
+        "base_relative_peak_m": 0.0,
+        "max_interstorey_drift_ratio": 0.003552681473019824,
+        "roof_absolute_accel_peak_m_s2": 0.4122256168299133,
+        "relative_equilibrium_residual": 7.243441517958279e-16,
+        "roof_peak_dt_0p02_vs_0p01_fraction": 0.0007109220773170995,
+        "roof_peak_dt_0p01_vs_0p005_fraction": 0.002239635649794943
+      },
+      "isolated": {
+        "first_mode_hz": 0.13638043790902019,
+        "roof_relative_peak_m": 0.008745299594532949,
+        "base_relative_peak_m": 0.008905635116034928,
+        "max_interstorey_drift_ratio": 0.00011086033115414311,
+        "roof_absolute_accel_peak_m_s2": 0.014213895473972893,
+        "relative_equilibrium_residual": 4.011752225330739e-16,
+        "roof_peak_dt_0p02_vs_0p01_fraction": 0.012756199105681225,
+        "roof_peak_dt_0p01_vs_0p005_fraction": 0.003584106342968503
+      }
+    },
+    "double_pulse": {
+      "fixed": {
+        "first_mode_hz": 0.2936993099912871,
+        "roof_relative_peak_m": 0.2773224906873556,
+        "base_relative_peak_m": 0.0,
+        "max_interstorey_drift_ratio": 0.015325179077420092,
+        "roof_absolute_accel_peak_m_s2": 1.457230793359852,
+        "relative_equilibrium_residual": 1.872294049484933e-14,
+        "roof_peak_dt_0p02_vs_0p01_fraction": 0.00040624862812150013,
+        "roof_peak_dt_0p01_vs_0p005_fraction": 4.171732356394042e-05
+      },
+      "isolated": {
+        "first_mode_hz": 0.13638043790902019,
+        "roof_relative_peak_m": 0.20715475364547506,
+        "base_relative_peak_m": 0.18315357523312129,
+        "max_interstorey_drift_ratio": 0.004189247523682266,
+        "roof_absolute_accel_peak_m_s2": 0.3865487612593546,
+        "relative_equilibrium_residual": 8.523422996796269e-15,
+        "roof_peak_dt_0p02_vs_0p01_fraction": 9.555552060101503e-05,
+        "roof_peak_dt_0p01_vs_0p005_fraction": 2.7313690693286247e-05
+      }
+    }
+  }
+}

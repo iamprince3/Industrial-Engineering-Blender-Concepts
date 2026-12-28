@@ -1,0 +1,7 @@
+{
+  "objects": 722,
+  "replayed_items": 21,
+  "material_count": 18,
+  "sample_assertions": 150,
+  "scope": "Native reopen metadata, visibility and robot segment actions; not IK, collision or field validation."
+}

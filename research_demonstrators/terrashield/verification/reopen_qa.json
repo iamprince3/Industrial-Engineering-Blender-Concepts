@@ -1,0 +1,16 @@
+{
+  "project": "TERRASHIELD",
+  "checks": {
+    "source_geometry_and_actions": true,
+    "object_count": true,
+    "source_animation_count": true,
+    "camera": true,
+    "resolution": true,
+    "render_samples_threads": true,
+    "cycles": true,
+    "three_native_cameras": true
+  },
+  "pass_count": 8,
+  "source_geometry_and_action_count": 953,
+  "scope": "native file integrity/visual scene checks; no physical validation"
+}

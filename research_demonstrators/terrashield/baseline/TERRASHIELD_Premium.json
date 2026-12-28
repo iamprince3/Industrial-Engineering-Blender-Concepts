@@ -1,0 +1,17 @@
+{
+  "project": "TERRASHIELD",
+  "source": "TERRASHIELD.blend",
+  "source_objects": 226,
+  "added_objects": 727,
+  "total_objects": 953,
+  "source_animation_object_count": 17,
+  "frame": 146,
+  "camera_names": [
+    "P | main structure perspective",
+    "P | conceptual isolation detail",
+    "P | cutaway architectural detail"
+  ],
+  "renderer": "CYCLES",
+  "status": "source staging only; actual render and fresh reopen QA pending",
+  "scope": "visual derivative; numerical source unaffected"
+}

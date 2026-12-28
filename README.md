@@ -48,3 +48,20 @@ Each concept has a separately designed technical report and editable slide prese
 | Electrified Container Terminal | [PDF](electric_container_port/Documentation/electric_container_port_Corporate_Technical_Report.pdf) | [PPTX](electric_container_port/Documentation/electric_container_port_Corporate_Project_Presentation.pptx) | [Walkthrough MP4](https://github.com/iamprince3/Industrial-Engineering-Blender-Concepts/releases/download/native-walkthroughs-2026-12-27/ELECTRIC_CONTAINER_PORT_Native_Blender_Walkthrough_120s.mp4) | [Captured viewport](electric_container_port/electric_container_port_actual_walkthrough_capture.png) |
 
 All five walkthroughs are distributed as [GitHub release assets](https://github.com/iamprince3/Industrial-Engineering-Blender-Concepts/releases/tag/native-walkthroughs-2026-12-27), with [SHA-256 verification manifest](Walkthrough_SHA256_Manifest.json). Previous source, technical SOPs, camera renders, and presentations remain available.
+
+
+## Additional independent research visualizations and concept studies — December 2026
+
+These additional original Blender demonstrators preserve the earlier five portfolio concepts above. The native model and actual Cycles stills are software evidence, not real installations, engineering certification or physical performance proof. The same [MIT license](LICENSE) covers the original authored material.
+
+| Project | Evidence and scope |
+|---|---|
+| [HYDROGUARD](research_demonstrators/hydroguard/README.md) | Native synthetic flood-depth visualization; 5,863 sampled animation checks repeated |
+| [RECYCLON](research_demonstrators/recyclon/README.md) | Native synthetic material recovery replay; 150 sampled checks repeated |
+| [TERRASHIELD](research_demonstrators/terrashield/README.md) | Native reduced-order structural response visualization; 8/8 V3 reopen checks |
+| [SUBTERRAX](research_demonstrators/subterrax/README.md) | Native synthetic utility-clearance visualization; 8/8 V3 reopen checks |
+| [OCEANEX](research_demonstrators/oceanex/README.md) | Native floating renewable-energy concept and reduced-order replay; 57/57 native V3 checks |
+| [HELIOS](standalone_concepts/helios/README.md) | Native civilian research-facility concept, two scenes and genuine camera stills; no operational physics claim |
+| [AERION](standalone_concepts/aerion/README.md) | Original fictional vehicle visual showcase only; source binary not included pending metadata review |
+
+The seven independent folders contain original authorship, authentic model evidence and explicit limitations. Generation scripts and baseline data excerpts are reference material; some refinement regeneration requires separately retained baseline assets. No proprietary binaries, original private backups or physical commissioning claims are included.

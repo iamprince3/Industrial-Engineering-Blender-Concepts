@@ -1,0 +1,187 @@
+{
+  "scope": "Synthetic 300 m by 300 m, closed boundary, no field data",
+  "grid": 12,
+  "cell_m": 25.0,
+  "area_m2": 625.0,
+  "duration_s": 3600,
+  "dt_s": 5.0,
+  "threshold_m": 0.15,
+  "conductance_per_s": 0.01,
+  "scenarios": [
+    {
+      "rain_mm_h": 40,
+      "blocked": false,
+      "rain_m3": 3599.9999999955867,
+      "infiltration_m3": 855.0000000004455,
+      "drain_m3": 2162.9818420218967,
+      "storage_m3": 582.018157978152,
+      "mass_residual_m3": -4.907633410766721e-09,
+      "mass_error_pct": 1.363231502992427e-10,
+      "max_depth_m": 0.16619244569183697,
+      "mean_depth_m": 0.006466868421979467,
+      "closed_road_cells": 1,
+      "route_open": true
+    },
+    {
+      "rain_mm_h": 40,
+      "blocked": true,
+      "rain_m3": 3599.9999999955867,
+      "infiltration_m3": 855.0000000004455,
+      "drain_m3": 1352.6252166127088,
+      "storage_m3": 1392.3747833871862,
+      "mass_residual_m3": -4.753928806167096e-09,
+      "mass_error_pct": 1.3205357794924788e-10,
+      "max_depth_m": 0.3347807366618288,
+      "mean_depth_m": 0.015470830926524291,
+      "closed_road_cells": 4,
+      "route_open": true
+    },
+    {
+      "rain_mm_h": 100,
+      "blocked": false,
+      "rain_m3": 9000.000000000691,
+      "infiltration_m3": 855.0000000004455,
+      "drain_m3": 3666.1389294108167,
+      "storage_m3": 4478.8610705915235,
+      "mass_residual_m3": -2.0945662981830537e-09,
+      "mass_error_pct": 2.327295886869881e-11,
+      "max_depth_m": 0.4838379722498853,
+      "mean_depth_m": 0.04976512300657248,
+      "closed_road_cells": 8,
+      "route_open": false
+    },
+    {
+      "rain_mm_h": 100,
+      "blocked": true,
+      "rain_m3": 9000.000000000691,
+      "infiltration_m3": 855.0000000004455,
+      "drain_m3": 2566.3331052610893,
+      "storage_m3": 5578.666894739228,
+      "mass_residual_m3": -7.185008144006133e-11,
+      "mass_error_pct": 7.983342382228424e-13,
+      "max_depth_m": 0.5760935408773248,
+      "mean_depth_m": 0.06198518771932476,
+      "closed_road_cells": 9,
+      "route_open": false
+    },
+    {
+      "rain_mm_h": 180,
+      "blocked": false,
+      "rain_m3": 16200.0,
+      "infiltration_m3": 855.0000000004455,
+      "drain_m3": 3712.5000000030564,
+      "storage_m3": 11632.500000000144,
+      "mass_residual_m3": -3.6452547647058964e-09,
+      "mass_error_pct": 2.2501572621641335e-11,
+      "max_depth_m": 0.7450267031789725,
+      "mean_depth_m": 0.12925000000000159,
+      "closed_road_cells": 16,
+      "route_open": false
+    },
+    {
+      "rain_mm_h": 180,
+      "blocked": true,
+      "rain_m3": 16200.0,
+      "infiltration_m3": 855.0000000004455,
+      "drain_m3": 2612.500000000728,
+      "storage_m3": 12732.500000000111,
+      "mass_residual_m3": -1.2842065189033747e-09,
+      "mass_error_pct": 7.927200733971448e-12,
+      "max_depth_m": 0.7882346838947843,
+      "mean_depth_m": 0.14147222222222344,
+      "closed_road_cells": 16,
+      "route_open": false
+    }
+  ],
+  "tests": [
+    {
+      "test": "Zero rainfall gives zero storage",
+      "pass": true,
+      "observed": 0.0
+    },
+    {
+      "test": "All six mass balances < 1e-7 percent",
+      "pass": true,
+      "observed": 1.363231502992427e-10
+    },
+    {
+      "test": "All cell depths nonnegative",
+      "pass": true,
+      "observed": 0.0
+    },
+    {
+      "test": "All three blocked scenarios retain no less water",
+      "pass": true,
+      "observed": [
+        810.356625,
+        1099.805824,
+        1100.0
+      ]
+    },
+    {
+      "test": "Rainfall volume agrees with analytical input",
+      "pass": true,
+      "observed": 4.2587089410517365e-10
+    },
+    {
+      "test": "Donor cap and pair transfer conservation",
+      "pass": true,
+      "observed": [
+        1.4210854715202004e-14,
+        99.99999999999999
+      ]
+    },
+    {
+      "test": "Equal hydraulic heads give zero transfer",
+      "pass": true,
+      "observed": 125.0
+    },
+    {
+      "test": "Dry road grid connects gate to hospital",
+      "pass": true,
+      "observed": true
+    },
+    {
+      "test": "Flooded gate blocks access",
+      "pass": true,
+      "observed": true
+    },
+    {
+      "test": "Time step sensitivity recorded and <=0.02 m for selected model",
+      "pass": true,
+      "observed": 0.00011825632038997558
+    },
+    {
+      "test": "Finite water accounting 40 blocked=False",
+      "pass": true,
+      "observed": 1.363231502992427e-10
+    },
+    {
+      "test": "Finite water accounting 40 blocked=True",
+      "pass": true,
+      "observed": 1.3205357794924788e-10
+    },
+    {
+      "test": "Finite water accounting 100 blocked=False",
+      "pass": true,
+      "observed": 2.327295886869881e-11
+    },
+    {
+      "test": "Finite water accounting 100 blocked=True",
+      "pass": true,
+      "observed": 7.983342382228424e-13
+    },
+    {
+      "test": "Finite water accounting 180 blocked=False",
+      "pass": true,
+      "observed": 2.2501572621641335e-11
+    },
+    {
+      "test": "Finite water accounting 180 blocked=True",
+      "pass": true,
+      "observed": 7.927200733971448e-12
+    }
+  ],
+  "passed": 16,
+  "total": 16
+}

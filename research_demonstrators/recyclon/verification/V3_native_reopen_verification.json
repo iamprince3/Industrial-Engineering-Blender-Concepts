@@ -1,0 +1,12 @@
+{
+  "original_objects_matched": 722,
+  "original_objects": 722,
+  "all_original_object_fingerprints_match": true,
+  "added_objects": 210,
+  "new_objects_total": 932,
+  "old_verification_assertions_retested": 150,
+  "old_scene_numeric_properties_unchanged": true,
+  "scene_materials": 26,
+  "scope": "Real native Blender 4.3.2 reopen and existing data-linked animation checks; no physical model validation or new results.",
+  "replayed_items": 21
+}
