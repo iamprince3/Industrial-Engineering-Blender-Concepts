@@ -65,3 +65,25 @@ These additional original Blender demonstrators preserve the earlier five portfo
 | [AERION](standalone_concepts/aerion/README.md) | Original fictional vehicle visual showcase only; source binary not included pending metadata review |
 
 The seven independent folders contain original authorship, authentic model evidence and explicit limitations. Generation scripts and baseline data excerpts are reference material; some refinement regeneration requires separately retained baseline assets. No proprietary binaries, original private backups or physical commissioning claims are included.
+
+
+## Selected native evidence gallery
+
+Existing public evidence is displayed inline for convenient review. The first five images are captured frames from the already published native viewport walkthroughs linked above; the seven research and standalone concept images are genuine rendered Blender stills, not live software captures or physical test evidence. All existing source and documentation links remain unchanged.
+
+| Engineering project | Engineering project |
+|---|---|
+| **Semiconductor wafer fabrication** | **Offshore wind / HVDC** |
+| ![Semiconductor wafer fabrication](wafer_fab/wafer_fab_actual_walkthrough_capture.png) | ![Offshore wind / HVDC](offshore_hvdc/offshore_hvdc_actual_walkthrough_capture.png) |
+| **Liquid-cooled AI compute hall** | **Underground pumped hydro** |
+| ![Liquid-cooled AI compute hall](ai_data_center/ai_data_center_actual_walkthrough_capture.png) | ![Underground pumped hydro](pumped_hydro/pumped_hydro_actual_walkthrough_capture.png) |
+| **Electrified container terminal** | **HYDROGUARD** |
+| ![Electrified container terminal](electric_container_port/electric_container_port_actual_walkthrough_capture.png) | ![HYDROGUARD](research_demonstrators/hydroguard/renders/HYDROGUARD_V3_Overview.png) |
+| **RECYCLON** | **TERRASHIELD** |
+| ![RECYCLON](research_demonstrators/recyclon/renders/RECYCLON_V3_Overview.png) | ![TERRASHIELD](research_demonstrators/terrashield/renders/TERRASHIELD_V3_Actual_Render.png) |
+| **SUBTERRAX** | **OCEANEX** |
+| ![SUBTERRAX](research_demonstrators/subterrax/renders/SUBTERRAX_V3_Actual_Render.png) | ![OCEANEX](research_demonstrators/oceanex/renders/OCEANEX_V3_COASTAL_HERO.png) |
+| **HELIOS** | **AERION** |
+| ![HELIOS](standalone_concepts/helios/renders/HELIOS_01_Hall.jpg) | ![AERION](standalone_concepts/aerion/renders/AERION_Actual_Final_Review_Contact.jpg) |
+
+The original five 120-second release videos remain available from the links above. Research concept imagery does not establish physical validation; AERION remains a visual-only showcase with its private editable binary withheld.
